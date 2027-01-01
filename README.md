@@ -19,7 +19,7 @@ A wireless Bluetooth Low Energy (BLE) air mouse built with a classic ESP32, an M
 
 | ESP32 DevKit | MPU6050 Module |
 | :---: | :---: |
-| ![ESP32 DevKit](assets/esp32.jpg) | ![MPU6050](assets/mpu6050.png) |
+| ![ESP32 DevKit](ESP32S_38Pin_Development_Board.webp) | ![MPU6050](6axis.webp) |
 
 
 See [docs/wiring.md](docs/wiring.md) for pin connections (schematic not yet archived).
