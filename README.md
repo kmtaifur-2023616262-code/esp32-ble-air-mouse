@@ -13,6 +13,15 @@ A wireless Bluetooth Low Energy (BLE) air mouse built with a classic ESP32, an M
 - MPU6050 IMU module
 - 4x capacitive touch pads/wires on `GPIO 4`, `GPIO 13`, `GPIO 15`, `GPIO 14`
 
+- ESP32 DevKit (classic ESP32 with touch-capable GPIOs)
+- MPU6050 IMU module
+
+
+| ESP32 DevKit | MPU6050 Module |
+| :---: | :---: |
+| ![ESP32 DevKit](assets/esp32.jpg) | ![MPU6050](assets/mpu6050.png) |
+
+
 See [docs/wiring.md](docs/wiring.md) for pin connections (schematic not yet archived).
 
 ## Software & Libraries
